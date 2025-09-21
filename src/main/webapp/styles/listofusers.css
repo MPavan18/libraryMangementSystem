@@ -1,0 +1,57 @@
+@charset "UTF-8";
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.popup {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 800px;
+    width: 90%;
+    position: relative;
+    animation: fadeIn 0.3s ease-in-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+.table {
+    margin-bottom: 20px;
+}
+.table th, .table td {
+    vertical-align: middle;
+    padding: 12px;
+}
+.table-hover tbody tr:hover {
+    background-color: #f1f1f1;
+}
+.btn-sm {
+    padding: 5px 10px;
+}
+.button-group {
+    text-align: center;
+    margin-top: 20px;
+}
+.button-group .btn {
+    margin: 0 10px;
+}
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: #666;
+}
+.close-button:hover {
+    color: #000;
+}

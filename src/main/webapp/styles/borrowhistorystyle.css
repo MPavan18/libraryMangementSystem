@@ -1,0 +1,56 @@
+@charset "UTF-8";
+body {
+    background-color: #f4f7fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.container {
+    margin-top: 30px;
+    max-width: 1200px;
+}
+.table {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+.table th {
+    background-color: #007bff;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
+.table td {
+    vertical-align: middle;
+    padding: 12px;
+    text-align: center;
+}
+.table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+.table tr:hover {
+    background-color: #e9ecef;
+}
+
+.btn-home {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #999999;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.btn-home:hover {
+    background-color: #0056b3;
+    color: #ffffff;
+}
+
+.table a {
+    color: #007bff;
+    transition: color 0.3s;
+}
+.table a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}

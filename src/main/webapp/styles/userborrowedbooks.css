@@ -1,0 +1,62 @@
+@charset "UTF-8";
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.custom-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #dee2e6;
+}
+
+.page-title {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.table thead th {
+    background-color: #343a40;
+    color: #ffffff;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f1f1;
+    transition: background-color 0.3s;
+}
+
+.btn-outline-primary {
+    font-weight: 500;
+}
+
+.btn-success {
+    font-weight: 500;
+    padding: 5px 12px;
+}
+
+.alert {
+    background-color: #fff3cd;
+    border-color: #ffeeba;
+    color: #856404;
+}
+
+.alert h5 {
+    font-weight: 500;
+}
+
+@media (max-width: 576px) {
+    .page-title {
+        font-size: 1.25rem;
+        text-align: center;
+    }
+
+    .btn {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .d-flex.justify-content-between {
+        flex-direction: column;
+        align-items: center;
+    }
+}
